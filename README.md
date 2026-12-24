@@ -17,12 +17,13 @@ A Windows app that shows your Codex, Claude Code and Google Antigravity usage li
 - 한도 도달, 초기화, AI 작업 완료 알림
 - 일별·모델별·프로젝트별 토큰 통계와 주간 리포트
 - 프로젝트별 AI 작업 시간, 최근 8주로 본 요금제 적정성
+- 공유 폴더(OneDrive 등)로 여러 PC의 토큰 통계 합치기
 
 ## 개인정보
 
 - 이 PC에 로그인된 계정의 사용량만 보여줍니다. 로그인 토큰 파일은 읽지 않으며, 한도 조회는 각 회사의 공식 프로그램이 합니다.
 - 통계를 위해 이 PC에 있는 AI 기록 파일을 읽지만 시각, 모델, 폴더 이름, 토큰 수, 작업에 걸린 시간만 저장합니다. 대화 내용은 저장하지 않습니다.
-- 기록은 `사용자 폴더\.ai-usage-monitor`에만 저장합니다. 설정에서 백업 폴더를 고르면 그곳에도 하루에 한 번 복사하며, AI 원본 기록(대화 포함) 백업은 따로 켜야 합니다. 앱이 직접 연결하는 곳은 업데이트를 확인하는 GitHub뿐입니다.
+- 기록은 `사용자 폴더\.ai-usage-monitor`에만 저장합니다. 설정에서 백업 폴더를 고르면 그곳에도 하루에 한 번 복사하며, AI 원본 기록(대화 포함) 백업은 따로 켜야 합니다. 여러 PC의 통계를 합치려고 공유 폴더를 고르면 위의 통계와 PC 이름, 프로젝트 이름을 그 폴더에도 저장합니다. 앱이 직접 연결하는 곳은 업데이트를 확인하는 GitHub뿐입니다.
 
 ## 제거
 
@@ -34,7 +35,7 @@ Windows `설정` → `앱` → `설치된 앱` → `AI Usage Monitor` → `제�
 
 The app is not code-signed, so SmartScreen may warn you: choose `More info` → `Run anyway` if you downloaded it from this page. SHA-256 hashes are listed in each release.
 
-The CLI or desktop app of each AI you want to track must be installed and signed in. The app never reads login token files, keeps its data only in `.ai-usage-monitor` in your user folder (plus a backup folder if you choose one), and itself connects only to GitHub to check for updates. Uninstall from Windows Settings → Apps.
+The CLI or desktop app of each AI you want to track must be installed and signed in. The app never reads login token files, keeps its data only in `.ai-usage-monitor` in your user folder (plus a backup folder and a shared folder for combining stats from several PCs, if you choose them), and itself connects only to GitHub to check for updates. Uninstall from Windows Settings → Apps.
 
 ---
 
